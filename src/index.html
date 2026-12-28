@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MedHost — Put your pharmacy or clinic online today</title>
   <meta name="description" content="Build a mobile-ready website for your pharmacy or clinic in minutes. Show your drug license or registration number, take WhatsApp orders and bookings, and print a counter QR standee." />
-  <meta name="theme-color" content="#F4F6F1" />
+  <meta name="theme-color" content="#FFFFFF" />
   <script>
     (function () {
       var t = 'light';
       try { t = localStorage.getItem('medhost:theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {}
       document.documentElement.dataset.theme = t;
-      document.querySelector('meta[name="theme-color"]').content = t === 'dark' ? '#09110C' : '#F4F6F1';
+      document.querySelector('meta[name="theme-color"]').content = t === 'dark' ? '#09110C' : '#FFFFFF';
     })();
   </script>
   <meta property="og:type" content="website" />
@@ -50,7 +50,7 @@
   <style>
     :root {
       color-scheme: light;
-      --c-paper: 244 246 241; --c-surface: 255 255 255; --c-surface-2: 248 250 246; --c-sunk: 233 238 230; --c-field: 255 255 255;
+      --c-paper: 255 255 255; --c-surface: 255 255 255; --c-surface-2: 248 250 246; --c-sunk: 233 238 230; --c-field: 255 255 255;
       --c-ink: 20 34 25; --c-muted: 91 106 96; --c-line: 220 226 217; --c-line-2: 197 205 194; --c-line-hover: 183 194 180;
       --c-green: 10 122 69; --c-green-d: 7 94 53; --c-tint: 233 245 238;
       --c-night: 14 29 21; --c-night-2: 22 41 31; --c-night-3: 31 56 41; --c-rx: 42 59 183;
@@ -2567,7 +2567,7 @@
 
     function setTheme(theme) {
       document.documentElement.dataset.theme = theme;
-      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#09110C' : '#F4F6F1';
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#09110C' : '#FFFFFF';
       $('theme-btn').setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
       try { localStorage.setItem('medhost:theme', theme); } catch (e) {}
     }
