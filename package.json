@@ -1,0 +1,6 @@
+{
+  "name": "medhost-frontend",
+  "private": true,
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": { "tailwindcss": "3.4.17", "qrcode-generator": "1.4.4" }
+}
