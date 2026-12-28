@@ -1,17 +1,20 @@
-/** Keep in sync with the inline tailwind.config in src/index.html */
+/** Keep in sync with the inline tailwind.config in src/index.html. Colours read CSS variables so light/dark themes switch. */
+const v = (name) => `rgb(var(--c-${name}) / <alpha-value>)`;
 module.exports = {
   content: ['./src/index.html'],
   theme: {
     extend: {
       colors: {
-        paper: '#F4F6F1',
-        ink: '#142219',
-        muted: '#5B6A60',
-        line: '#DCE2D9',
-        green: { DEFAULT: '#0A7A45', dark: '#075E35', tint: '#E9F5EE' },
+        paper: v('paper'),
+        surface: { DEFAULT: v('surface'), 2: v('surface-2') },
+        sunk: v('sunk'),
+        ink: v('ink'),
+        muted: v('muted'),
+        line: v('line'),
+        green: { DEFAULT: v('green'), dark: v('green-d'), tint: v('tint') },
         led: '#2BE07A',
-        night: { DEFAULT: '#0E1D15', 2: '#16291F', 3: '#1F3829' },
-        rx: '#2A3BB7'
+        night: { DEFAULT: v('night'), 2: v('night-2'), 3: v('night-3') },
+        rx: v('rx')
       },
       fontFamily: {
         sans: ['Figtree', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
